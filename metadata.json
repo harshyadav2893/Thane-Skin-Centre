@@ -1,0 +1,6 @@
+{
+  "name": "Thane Skin Centre",
+  "description": "Complete Skin Care Solutions since 2002 by Dr. Vinay V. Gopalani",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

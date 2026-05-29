@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Refined clinical colors based on logo styling */
+  --color-brand-teal-light: #f0f7f7;
+  --color-brand-teal-soft: #d5e9e8;
+  --color-brand-teal-medium: #0e7490;
+  --color-brand-teal-dark: #0f4c4c;
+  --color-brand-coral: #e0533c; /* Echoes the orange-red follicle emblem logo */
+  --color-brand-coral-hover: #c8432c;
+  --color-brand-cream: #fafdfd;
+  --color-brand-slate: #1e293b;
+
+  --animate-fade-in-up: fade-in-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  --animate-pulse-slow: pulse-slow 3s infinite ease-in-out;
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse-slow {
+  0%, 100% {
+    opacity: 0.3;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+/* Custom Utilities for Premium Editorial Grid & Accent lines */
+.gradient-mesh {
+  background-color: #fafdfd;
+  background-image: 
+    radial-gradient(at 0% 0%, rgba(14, 116, 144, 0.04) 0px, transparent 50%),
+    radial-gradient(at 100% 0%, rgba(224, 83, 60, 0.03) 0px, transparent 50%),
+    radial-gradient(at 50% 100%, rgba(15, 76, 76, 0.03) 0px, transparent 50%);
+}
+
+.glow-card-hover {
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glow-card-hover:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px -10px rgba(14, 116, 144, 0.12);
+  border-color: rgba(14, 116, 144, 0.25);
+}
+
+.accordion-transition {
+  transition: max-height 0.3s ease-in-out, opacity 0.2s ease-in-out;
+}
